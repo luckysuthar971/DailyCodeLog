@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0383-ransom-note) |
 ## Stack
 |  |
 | ------- |
@@ -88,10 +89,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0383-ransom-note) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0349-intersection-of-two-arrays) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/luckysuthar971/DailyCodeLog/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
